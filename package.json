@@ -1,0 +1,10 @@
+{
+  "name": "cia-lead-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coverage Insurance Agency lead pipeline board",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
